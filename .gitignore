@@ -1,0 +1,18 @@
+# Local release artifacts
+*.exe
+*.zip
+
+# Windows noise
+Thumbs.db
+desktop.ini
+
+# Logs/temp
+*.log
+*.tmp
+*.bak
+
+# Build folders
+dist/
+build/
+out/
+release-assets/
